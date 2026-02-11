@@ -1,0 +1,99 @@
+ONE-PAGE EXPLANATION
+====================
+Major Aerospace CSWE Internship Task - Drone Telemetry Simulator
+
+WHAT I BUILT:
+-------------
+I created an interactive web-based drone telemetry simulator that displays 
+real-time flight data for 30 seconds. The system shows Altitude, Speed, 
+Battery %, and GPS Coordinates, updating every second with realistic flight 
+patterns.
+
+I chose to implement this using HTML, CSS, and JavaScript as these are the 
+tools I'm most proficient with from my web development experience.
+
+HOW IT WORKS:
+-------------
+The simulator uses mathematical models to create realistic drone flight behavior:
+
+- ALTITUDE: Follows a parabolic trajectory (climb → peak at 500m → descend)
+- SPEED: Varies with sinusoidal patterns (0-20 m/s) plus random fluctuations  
+- BATTERY: Decreases from 100% to ~75% over 30 seconds
+- GPS: Starting coordinates drift slightly each second to simulate movement
+- ADDITIONAL DATA: Voltage, satellites, heading, and temperature
+
+The simulation uses:
+- Time-based calculations for smooth 30-second progression
+- Random variations for realistic behavior
+- Mathematical functions (sine/cosine) for natural flight patterns
+- 1-second update intervals (31 total updates from t=0 to t=30)
+
+TECHNICAL IMPLEMENTATION:
+-------------------------
+**Technologies Used:**
+- HTML5 - Semantic structure
+- CSS3 - Styling, animations, gradients, responsive layout
+- JavaScript ES6+ - Logic and real-time updates
+- SVG - Circular gauge graphics
+- No external libraries or dependencies
+
+**Key Features:**
+- Animated circular gauges using SVG
+- Color-coded status indicators (green/orange/red)
+- Responsive grid layout (CSS Grid + Flexbox)
+- Mission timer with progress bar
+- Real-time data cards for GPS, System Status, and Flight Data
+- Glassmorphism design effects
+- Cross-platform compatibility
+
+**Code Quality:**
+- Clean, modular JavaScript functions
+- Well-organized CSS with clear naming conventions
+- Semantic HTML structure
+- Comprehensive comments
+- Performance-optimized animations
+- No external dependencies
+
+CREATIVITY HIGHLIGHTS:
+----------------------
+1. Professional aerospace-themed design (blue/purple gradients)
+2. Smooth SVG gauge animations with color transitions
+3. Glassmorphism UI effects (backdrop blur)
+4. Realistic flight physics simulation using trigonometry
+5. Intuitive data visualization with multiple coordinated displays
+6. Production-ready code quality
+7. Responsive design that works on all devices
+
+WHY WEB TECHNOLOGY?
+-------------------
+I chose web technologies because:
+- They're my core strength (MERN stack experience)
+- Modern aerospace companies use web dashboards for telemetry
+- Web apps provide universal access across all devices
+- Rich visualization capabilities with SVG/Canvas
+- Easy integration with APIs and backend systems
+- Fast iteration and deployment
+- Real-world applicable skills
+
+This approach demonstrates my ability to leverage my actual web development 
+skills to solve real problems, rather than trying to fake proficiency in 
+languages I'm less familiar with.
+
+TECHNICAL DETAILS:
+------------------
+- Update Rate: 1 second intervals
+- Duration: Exactly 30 seconds (31 data points)
+- Altitude Range: 0-500 meters with parabolic trajectory
+- Speed Range: 0-20 m/s with sinusoidal variation
+- Battery: Linear decrease with random fluctuations
+- GPS: Realistic coordinate drift
+- File Size: Single HTML file (~19KB, no dependencies)
+
+This project demonstrates my front-end development skills, mathematical 
+thinking, UI/UX design ability, and understanding of how to build professional, 
+production-ready web applications - all relevant skills for modern software 
+engineering roles.
+
+Author: Harshitha Valli Modugumudi
+Date: February 11, 2026
+Contact: mharshitha7342
